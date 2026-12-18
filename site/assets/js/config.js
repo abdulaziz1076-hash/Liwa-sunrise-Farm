@@ -4,7 +4,7 @@
 //  انسخ Project URL و anon public key والصقهم هنا.
 //  (مفتاح anon عام ومسموح يكون في الموقع. لا تحط هنا service_role أبداً)
 // ============================================================
-export const SUPABASE_URL = 'https://supabase.com/dashboard/project/llqylxkcieoceueeedpq';
+export const SUPABASE_URL = 'https://llqylxkcieoceueeedpq.supabase.co';
 export const SUPABASE_ANON_KEY = 'sb_publishable_ecSXg6kCvzRh19iSAbB3Ow_3p3l9BgA';
 
 // رقم واتساب الدعم والإيميل الرسمي (يظهر في صفحات التواصل)
