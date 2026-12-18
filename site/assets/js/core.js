@@ -260,12 +260,12 @@ const TINTS = ['#E9F2EC', '#F4EBD9', '#EAEFF4', '#F3E6E1', '#ECEAF3', '#E6F0EE']
 export const tint = id => TINTS[Number(id || 0) % TINTS.length];
 
 // ---------- التصنيفات ----------
-let CATS = JSON.parse(sessionStorage.getItem('sq_cats') || 'null');
+let CATS = JSON.parse(sessionStorage.getItem('sq_cats2') || 'null');
 export const catName = slug => (CATS || []).find(c => c.slug === slug)?.name || '';
 export async function loadCats() {
   if (CATS) return CATS;
   const { data } = await sb.from('categories').select('slug,name,sort').order('sort');
-  CATS = data || []; sessionStorage.setItem('sq_cats', JSON.stringify(CATS)); return CATS;
+  CATS = data || []; if (CATS.length) sessionStorage.setItem('sq_cats2', JSON.stringify(CATS)); return CATS;
 }
 
 export const STORE_PUBLIC = 'id,slug,name,tagline,category,emirate,area,logo_url,cover_url,mode,license_status,is_featured,plan,created_at';
